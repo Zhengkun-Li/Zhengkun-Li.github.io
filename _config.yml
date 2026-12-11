@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Zhengkun Li's HomePage"
-description              : "Robotics Engineer and Researcher"
+description              : "Founding robotic engineer"
 repository               : "Zhengkun-Li/Zhengkun-Li.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -21,9 +21,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Zhengkun Li 李政坤"
-  avatar           : "images/zhengkun.jpg"
-  bio              : ""
+  name             : "Zhengkun Li\n李政坤"
+  avatar           : "/images/zhengkun.jpg"
+  bio              : "Founding robotic engineer · Autonomy · Perception · Sensing"
   location         : "Santa Maria, CA, USA"
   employer         : "TRIC Robotics"
   pubmed           : 
