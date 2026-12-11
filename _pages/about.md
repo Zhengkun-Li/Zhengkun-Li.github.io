@@ -112,10 +112,6 @@ Before that, with <a href='https://scholar.google.com/citations?user=3A9RLWwAAAA
 </div>
 </div>
 
-# Academic Research
-
-Papers stay on the page. They are no longer the first thing a visitor sees.
-
 {% include academic_projects.md %}
 
 <span class='anchor' id='skills'></span>
